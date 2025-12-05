@@ -1,0 +1,23 @@
+# Example configuration file for git-ai-guard
+# Copy this to .git-ai-guard.yml in your repository root
+
+# Ollama model to use (must be available on the server)
+model: llama2:latest
+
+# Ollama server URL (can be local or remote)
+# Local: http://localhost:11434
+# Remote: http://86.50.169.115:11434
+ollama_url: http://localhost:11434
+
+# Commit message style
+message_style: conventional
+
+# Regex pattern to match ticket IDs in branch names and commit messages
+ticket_regex: "[A-Z]+-[0-9]+"
+
+# Maximum diff size to process (in characters)
+max_diff_size: 50000
+
+# LLM temperature (0.0 = deterministic, 1.0 = creative)
+temperature: 0.2
+
